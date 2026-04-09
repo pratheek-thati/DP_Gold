@@ -1,0 +1,229 @@
+*{
+    font-size: 18px;
+    color: antiquewhite;
+    font-style: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #00030C;
+}
+
+#logo{
+    height: 60px;
+    width: 60px;
+}
+
+#bill{
+    color: rgb(27, 26, 26);
+    background-color: #c89f38;
+    border:none;
+    width:60px;
+    height: 26px;
+    text-align: center;
+    padding: 2px 2px 2px 2px;
+    border-radius: 4px;
+}
+
+.container_nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 12px;
+    padding-right:12px;
+    padding-top: 3px;
+    padding-bottom: 2px;
+    /* margin-bottom: 130px; */
+    background-color: rgb(5, 5, 29);
+    box-shadow: inset 0 0 6px 2px rgb(216, 191, 113);
+}
+
+.left_nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+    gap: 24px;
+}
+
+.bg0{
+    background-image: url(Icons/background-golden-particle-dust-powder.jpg);
+    height: 100vh;
+    background-size: cover;
+    position: relative;
+    isolation: isolate;
+    box-shadow: inset 0 0 60px 20px rgb(216, 191, 113);
+}
+
+.bg0::after{
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgb(7, 7, 47);
+    opacity: 0.15;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+}
+
+.main_container{
+    width: 55%;
+    border-radius: 8px;
+}
+
+.spot_container{
+    background-color: rgb(7, 7, 47);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    /*border: 1px solid  rgb(233, 152, 1);*/
+    margin-bottom: 20px;
+    margin-top: 140px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+.spot_box{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.spot_region{
+    color: #b88e23;
+    font-size: 24px;
+}
+
+.spot_price{
+    color: antiquewhite;
+    font-size: 24px;
+}
+
+.region{
+    color: #b88e23;
+    font-size: 22px;
+}
+
+.price{
+    font-size: 22px;
+    color: antiquewhite;
+}
+
+.info{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 6px;
+    padding-right: 6px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    background-color: rgb(7, 7, 47);
+    border: 1px solid rgb(233, 152, 1);
+}
+
+.container_places{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 120px;
+}
+
+.bg{
+    background-image: url(Icons/21338255_6465120.jpg);
+    background-size: cover;
+    height:100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    isolation: isolate;
+    box-shadow: inset 0 0 60px 20px rgb(216, 191, 113);
+    margin-bottom: 20px;
+}
+
+.container{
+    width: 70%;
+}
+
+#O_F{
+    font-size: 42px;
+    padding-top: 36px;
+    padding-bottom: 100px;
+    text-decoration: underline white;
+    
+}
+
+.content{
+    font-size: 16px;
+    text-align: center;
+}
+
+.heading{
+    color:#a47e1e;
+    font-size: 24px;
+}
+
+h1{
+    text-align: center;
+    font-size: 24px;
+    text-decoration: underline whitesmoke;
+}
+
+span{
+    font-size: 18px;
+    color: #a47e1e;
+}
+
+#address{
+    font-size: 18px;
+    color: antiquewhite;
+    text-align: center;
+}
+
+.F_1st_row{
+    text-align: center;
+}
+
+#bg_1st{
+    text-align: center;
+}
+
+#bg_2nd{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 16px;
+    padding-bottom: 50px;
+}
+
+#bg_3rd{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 12px;
+    padding-bottom: 60px;
+}
+
+.bg::after{
+    content: '';
+    position:absolute;
+    inset:0;
+    z-index: -2;
+    background: rgb(7, 7, 47);
+    opacity: 0.28;
+}
+
+.city{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+#bottom{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap:20px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
